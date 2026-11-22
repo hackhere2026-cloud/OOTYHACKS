@@ -1,6 +1,6 @@
 # OOTY HACKS 2026 — The Summit Expedition
 
-A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, on **19–20 December 2026**. Teams: **1–4 members**. Registration: **₹1,000 per team**. Prize pool: **₹50,000**.
+A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, on **18–19 December 2026**. Teams: **1–4 members**. Registration: **₹1,000 per team**. Prize pool: **₹50,000**. Venue: **Mohammedaya Shadi Hall, Stone House Hill, Ooty**.
 
 ## Design and interactions
 
@@ -17,7 +17,7 @@ A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, 
 - No evaluation, submission, admin, team-login, or final portal routes are included in this phase.
 - Registration buttons lead to https://unstop.com/hackathons/ooty-hacks-hackhere-1768100.
 
-The exact venue, reporting time, organizing-team profiles, mentor/jury roster, benefit details, and prize distribution remain to be announced. Career offers are subject to partner selection. GoHub, Scidaforest, and Unstop use supplied logo assets; ELRO Tech and delyon remain typeset because no artwork was supplied for them.
+Venue: Mohammedaya Shadi Hall, Stone House Hill, Ooty. Registration & Onboarding: 4:00 PM – 5:00 PM, 18 December; Hackathon: 5:00 PM, 18 December – 5:00 PM, 19 December. Organizing-team profiles, mentor/jury roster, benefit details, and prize distribution remain to be announced. Career offers are subject to partner selection. GoHub, Scidaforest, and Unstop use supplied logo assets; ELRO Tech and delyon remain typeset because no artwork was supplied for them.
 
 ## Deploy on Vercel
 
