@@ -3839,45 +3839,10 @@ footer {
   margin-bottom: 46px
 }
 
-/* Confirmed Chief Guest spotlight card inside #juries. */
-.people-heading{display:block;text-align:center;margin:0 auto 44px}
-.people-grid{display:block}
-.guest-profile{max-width:740px;margin:0 auto;display:grid;grid-template-columns:250px 1fr;gap:36px;align-items:center;min-height:0;padding:26px;border-color:#a99d71;background:linear-gradient(155deg,#fcfbf5,#f1f0e3);box-shadow:0 16px 40px #1c312a14}
-.guest-portrait{width:100%;aspect-ratio:4/5;border-radius:4px;overflow:hidden;border:1px solid #b49c5e;margin:0;background:#e4e1d3;flex-shrink:0}
-.guest-portrait:before{z-index:2}
-.guest-portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
-.guest-details{display:flex;flex-direction:column;justify-content:center;padding:8px 0}
-.guest-details .eyebrow{font-size:9px;margin-bottom:12px;color:#75663d}
-.guest-details h3{font-size:clamp(24px,2.5vw,32px);line-height:1.2;letter-spacing:-.6px;margin:0 0 10px}
-.guest-role{font-size:15px;line-height:1.6;color:var(--muted);margin:0 0 6px}
-.guest-org{font-size:15px;font-weight:600;color:var(--ink);margin:0}
-@media(max-width:700px){
-  .people-heading{text-align:left;margin-bottom:28px}
-  .guest-profile{grid-template-columns:1fr;max-width:400px;gap:22px;padding:22px}
-  .guest-portrait{max-width:260px;margin:0 auto}
-  .guest-details{padding:0}
-  .guest-details h3{font-size:23px}
-  .guest-role,.guest-org{font-size:14px}
+.venue-heading .section-title {
+  font-size: clamp(26px, 2.9vw, 40px);
+  line-height: 1.22
 }
-
-/* Confirmed Team HackHere organizer roster (6 members in a balanced 3x2 grid). */
-.team-grid{list-style:none;padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:46px}
-.team-member{border:1px solid #d0bd764a;background:linear-gradient(150deg,#1b332f,#102522);border-radius:5px;padding:24px 22px;display:flex;align-items:center;gap:18px;position:relative;overflow:hidden;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
-.team-member:hover{transform:translateY(-5px);border-color:#d7c5879e;box-shadow:0 16px 38px #0003}
-.team-monogram{width:52px;height:52px;border-radius:50%;border:1px solid #c9b57480;background:radial-gradient(circle at 35% 30%,#26423c,#112622);display:grid;place-items:center;font:600 14px/1 var(--mono);letter-spacing:.5px;color:var(--gold-light);flex-shrink:0}
-.team-member>div span{display:block;font:400 8px/1.5 var(--mono);letter-spacing:1.4px;color:#baac7e}
-.team-member>div h3{font:700 18px/1.3 var(--sans);margin:4px 0 0;color:#f2efe1;letter-spacing:-.2px}
-@media(max-width:900px){
-  .team-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-}
-@media(max-width:560px){
-  .team-grid{grid-template-columns:1fr;gap:12px;margin-top:30px}
-  .team-member{padding:18px 18px;gap:15px}
-  .team-monogram{width:46px;height:46px;font-size:13px}
-  .team-member>div h3{font-size:16px}
-}
-@media(prefers-reduced-motion:reduce){.team-member{transition:none}.team-member:hover{transform:none}}
-.motion-paused .team-member{transition:none}.motion-paused .team-member:hover{transform:none}
 
 .venue-heading .venue-link {
   text-decoration: none;
@@ -4164,85 +4129,106 @@ footer {
   }
 }
 
-.people-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr))
+/* Confirmed Team HackHere organizer roster (6 members in a balanced 3x2 grid). */
+.team-grid {
+  list-style: none;
+  padding: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 46px
 }
 
-.guest-profile {
-  padding: 22px;
-  border-color: #a99d71;
-  background: linear-gradient(155deg, #fcfbf5, #f1f0e3);
-  box-shadow: 0 14px 36px #1c312a12
-}
-
-.guest-portrait {
-  width: 100%;
-  aspect-ratio: 4/3;
-  border-radius: 4px;
+.team-member {
+  border: 1px solid #d0bd764a;
+  background: linear-gradient(150deg, #1b332f, #102522);
+  border-radius: 5px;
+  padding: 24px 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  position: relative;
   overflow: hidden;
-  border: 1px solid #b49c5e;
-  margin-bottom: 20px;
-  background: #e4e1d3;
+  transition: transform .35s var(--ease), border-color .35s, box-shadow .35s
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  border-color: #d7c5879e;
+  box-shadow: 0 16px 38px #0003
+}
+
+.team-monogram {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid #c9b57480;
+  background: radial-gradient(circle at 35% 30%, #26423c, #112622);
+  display: grid;
+  place-items: center;
+  font: 600 14px/1 var(--mono);
+  letter-spacing: .5px;
+  color: var(--gold-light);
   flex-shrink: 0
 }
 
-.guest-portrait:before {
-  z-index: 2
+.team-member>div span {
+  display: block;
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 1.4px;
+  color: #baac7e
 }
 
-.guest-portrait img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  display: block
+.team-member>div h3 {
+  font: 700 18px/1.3 var(--sans);
+  margin: 4px 0 0;
+  color: #f2efe1;
+  letter-spacing: -.2px
 }
 
-.guest-details {
-  display: flex;
-  flex-direction: column;
-  flex: 1
+@media(max-width:900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px
+  }
 }
 
-.guest-details .eyebrow {
-  font-size: 8px;
-  margin-bottom: 8px;
-  color: #75663d
-}
-
-.guest-details h3 {
-  font-size: 21px;
-  line-height: 1.25;
-  margin: 0 0 6px
-}
-
-.guest-role {
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--muted);
-  margin: 0 0 4px
-}
-
-.guest-org {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--ink);
-  margin: 0
-}
-
-.guest-details small {
-  color: #75663d;
-  border-top: 1px solid #a99d7145;
-  padding-top: 15px;
-  margin-top: auto
-}
-
-@media(max-width:850px) {
-  .people-grid {
-    grid-template-columns: 1fr
+@media(max-width:560px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 30px
   }
 
-  .guest-portrait {
-    max-width: 340px
+  .team-member {
+    padding: 18px 18px;
+    gap: 15px
   }
+
+  .team-monogram {
+    width: 46px;
+    height: 46px;
+    font-size: 13px
+  }
+
+  .team-member>div h3 {
+    font-size: 16px
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .team-member {
+    transition: none
+  }
+
+  .team-member:hover {
+    transform: none
+  }
+}
+
+.motion-paused .team-member {
+  transition: none
+}
+
+.motion-paused .team-member:hover {
+  transform: none
 }
