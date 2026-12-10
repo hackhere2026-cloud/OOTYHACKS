@@ -17,7 +17,7 @@ A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, 
 - No evaluation, submission, admin, team-login, or final portal routes are included in this phase.
 - Registration buttons lead to https://unstop.com/hackathons/ooty-hacks-hackhere-1768100.
 
-Venue: [Niligiri Mavatta Vokkaligara Sangam Girriappa Gowder Mandapam](https://share.google/DhZ7CzVevqEgIvYTc), Ooty. Registration & Onboarding: 4:00 PM – 5:00 PM, 18 December; Hackathon: 5:00 PM, 18 December – 5:00 PM, 19 December. Organizing-team profiles, mentor/jury roster, benefit details, and prize distribution remain to be announced. Career offers are subject to partner selection. Sponsors and partners (SkillTuned, Unstop, UptoSkills, and adaption) use supplied logo assets.
+Venue: [Niligiri Mavatta Vokkaligara Sangam Girriappa Gowder Mandapam](https://share.google/DhZ7CzVevqEgIvYTc), Ooty. Verification & Onboarding: 1:00 PM – 2:00 PM, 18 December; Hackathon: 2:30 PM, 18 December – 2:30 PM, 19 December. Organizing-team profiles, mentor/jury roster, benefit details, and prize distribution remain to be announced. Career offers are subject to partner selection. Sponsors and partners (SkillTuned, Unstop, UptoSkills, and adaption) use supplied logo assets.
 
 ## Deploy on Vercel
 

@@ -68,9 +68,9 @@
     }, { threshold: 0.08, rootMargin: '0px 0px 35px 0px' });
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
   }
-  // Confirmed event schedule: Onboarding 18 Dec 4:00 PM, Kickoff 5:00 PM, Concludes 19 Dec 6:00 PM IST.
-  const eventStart = Date.parse('2026-12-18T16:00:00+05:30');
-  const eventEnd = Date.parse('2026-12-19T18:00:00+05:30');
+  // Updated event schedule: Verification & Onboarding 18 Dec 1:00 PM – 2:00 PM, Kickoff 2:30 PM, Concludes 19 Dec 2:30 PM IST.
+  const eventStart = Date.parse('2026-12-18T13:00:00+05:30');
+  const eventEnd = Date.parse('2026-12-19T14:30:00+05:30');
   const countdownIds = ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'];
   let countdownTimer;
   function updateCountdown() {
