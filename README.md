@@ -1,6 +1,6 @@
 # OOTY HACKS 2026 — The Summit Expedition
 
-A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, on **18–19 December 2026**. Teams: **1–4 members**. Registration: **₹1,000 per team**. Prize pool: **₹1,00,000**. Venue: **Niligiri Mavatta Vokkaligara Sangam Girriappa Gowder Mandapam, Ooty**.
+A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, on **19–20 December 2026**. Teams: **1–4 members**. Registration: **₹1,000 per team**. Prize pool: **₹1,00,000**. Venue: **Niligiri Mavatta Vokkaligara Sangam Girriappa Gowder Mandapam, Ooty**.
 
 ## Design and interactions
 
@@ -17,7 +17,7 @@ A static event website for the offline 24-hour hackathon in Ooty, The Nilgiris, 
 - No evaluation, submission, admin, team-login, or final portal routes are included in this phase.
 - Registration buttons lead to https://unstop.com/hackathons/ooty-hacks-hackhere-1768100.
 
-Venue: [Niligiri Mavatta Vokkaligara Sangam Girriappa Gowder Mandapam](https://share.google/DhZ7CzVevqEgIvYTc), Ooty. Verification & Onboarding: 1:00 PM – 2:00 PM, 18 December; Hackathon: 2:30 PM, 18 December – 2:30 PM, 19 December. Organizing-team profiles, mentor/jury roster, benefit details, and prize distribution remain to be announced. Career offers are subject to partner selection. Sponsors and partners (SkillTuned, Unstop, UptoSkills, and adaption) use supplied logo assets.
+Venue: [Niligiri Mavatta Vokkaligara Sangam Girriappa Gowder Mandapam](https://share.google/DhZ7CzVevqEgIvYTc), Ooty. Verification & Onboarding: 12:00 PM – 1:00 PM, 19 December; Hackathon: 1:30 PM, 19 December – 1:30 PM, 20 December. Organizing-team profiles, mentor/jury roster, benefit details, and prize distribution remain to be announced. Career offers are subject to partner selection. Sponsors and partners (SkillTuned, Unstop, UptoSkills, and adaption) use supplied logo assets.
 
 ## Deploy on Vercel
 

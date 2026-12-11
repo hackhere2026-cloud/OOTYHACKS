@@ -68,9 +68,9 @@
     }, { threshold: 0.08, rootMargin: '0px 0px 35px 0px' });
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
   }
-  // Updated event schedule: Verification & Onboarding 18 Dec 1:00 PM – 2:00 PM, Kickoff 2:30 PM, Concludes 19 Dec 2:30 PM IST.
-  const eventStart = Date.parse('2026-12-18T13:00:00+05:30');
-  const eventEnd = Date.parse('2026-12-19T14:30:00+05:30');
+  // Updated event schedule: Verification & Onboarding 19 Dec 12:00 PM – 1:00 PM, Kickoff 1:30 PM, Concludes 20 Dec 1:30 PM IST.
+  const eventStart = Date.parse('2026-12-19T12:00:00+05:30');
+  const eventEnd = Date.parse('2026-12-20T13:30:00+05:30');
   const countdownIds = ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'];
   let countdownTimer;
   function updateCountdown() {
@@ -78,7 +78,7 @@
     const seconds = Math.max(0, Math.floor((eventStart - now) / 1000));
     const values = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60];
     countdownIds.forEach((id, i) => { document.getElementById(id).textContent = String(values[i]).padStart(2, '0'); });
-    document.getElementById('countdown-status').textContent = now >= eventEnd ? 'The 2026 expedition has concluded.' : now >= eventStart ? 'The expedition is underway. Welcome to Ooty.' : '18 December 2026 · Ooty, India';
+    document.getElementById('countdown-status').textContent = now >= eventEnd ? 'The 2026 expedition has concluded.' : now >= eventStart ? 'The expedition is underway. Welcome to Ooty.' : '19 December 2026 · Ooty, India';
   }
   function startCountdown() { clearInterval(countdownTimer); updateCountdown(); countdownTimer = setInterval(updateCountdown, 1000); }
   startCountdown();
